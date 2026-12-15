@@ -1,0 +1,7 @@
+# Paper: Table 2 (ablations), the number of rounds T.
+name: rounds
+tasks: all
+agents: native
+rounds: [1, 3, 5, 10]
+sessions: 3
+methods: [default, reveal_missing]

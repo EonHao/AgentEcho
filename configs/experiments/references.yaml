@@ -1,0 +1,8 @@
+# Paper: Table 1, reference rows: one agent with all facts, and every agent deciding alone from its own facts.
+name: references
+harness: single
+tasks: all
+agents: native
+rounds: 0
+sessions: 5
+methods: [full_information, alone]

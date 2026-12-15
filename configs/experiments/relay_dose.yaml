@@ -1,0 +1,23 @@
+# Paper: Appendix A.7, Table 7 (relay dose-response, text). Worker 1 holds the hidden facts the decider lacks; e extra
+# workers repeat the shared facts (held), worker 1's facts (new), or another task's shared facts (filler). Within a
+# session every dose and variant shares the decider's holdings and option order.
+name: relay_dose
+harness: orchestrator_worker
+tasks: all
+agents: native
+rounds: 1
+sessions: 3
+methods:
+- {name: verbatim, e: 0}
+- {name: verbatim, e: 1, variant: held}
+- {name: verbatim, e: 1, variant: new}
+- {name: verbatim, e: 1, variant: filler}
+- {name: verbatim, e: 3, variant: held}
+- {name: verbatim, e: 3, variant: new}
+- {name: verbatim, e: 3, variant: filler}
+- {name: verbatim, e: 7, variant: held}
+- {name: verbatim, e: 7, variant: new}
+- {name: verbatim, e: 7, variant: filler}
+- {name: verbatim, e: 15, variant: held}
+- {name: verbatim, e: 15, variant: new}
+- {name: verbatim, e: 15, variant: filler}

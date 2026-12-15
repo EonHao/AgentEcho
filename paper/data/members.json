@@ -1,0 +1,524 @@
+{
+ "gemma4_e4b": {
+  "bandmas|3": {
+   "all": {
+    "mean": 52.38095238095239,
+    "tasks": 7
+   },
+   "original": {
+    "mean": 52.38095238095239,
+    "tasks": 7
+   },
+   "original_initial": {
+    "mean": 26.984126984126984,
+    "tasks": 7
+   }
+  },
+  "bandmas|4": {
+   "all": {
+    "mean": 40.12820512820513,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 40.2991452991453,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 12.735042735042734,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 42.857142857142854,
+    "tasks": 7
+   }
+  },
+  "bandmas|5": {
+   "all": {
+    "mean": 40.61538461538461,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 41.324786324786324,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 14.316239316239315,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 38.46153846153846,
+    "tasks": 65
+   }
+  },
+  "bandmas|7": {
+   "all": {
+    "mean": 33.55311355311355,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 35.38461538461538,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 13.376068376068377,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 31.367521367521366,
+    "tasks": 65
+   }
+  },
+  "bandmas|9": {
+   "all": {
+    "mean": 32.934472934472936,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 35.04273504273504,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 14.145299145299145,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 31.45299145299145,
+    "tasks": 65
+   }
+  },
+  "bandmas|17": {
+   "all": {
+    "mean": 25.7315233785822,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 27.094017094017094,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 11.794871794871794,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 25.35643843336151,
+    "tasks": 65
+   }
+  },
+  "default|3": {
+   "all": {
+    "mean": 42.857142857142854,
+    "tasks": 7
+   },
+   "original": {
+    "mean": 42.857142857142854,
+    "tasks": 7
+   },
+   "original_initial": {
+    "mean": 25.396825396825395,
+    "tasks": 7
+   }
+  },
+  "default|4": {
+   "all": {
+    "mean": 30.0,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 30.0,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 13.547008547008547,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 28.57142857142857,
+    "tasks": 7
+   }
+  },
+  "default|5": {
+   "all": {
+    "mean": 21.128205128205128,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 21.495726495726494,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 13.58974358974359,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 20.0,
+    "tasks": 65
+   }
+  },
+  "default|7": {
+   "all": {
+    "mean": 16.263736263736263,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 16.41025641025641,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 13.119658119658121,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 16.068376068376068,
+    "tasks": 65
+   }
+  },
+  "default|9": {
+   "all": {
+    "mean": 12.136752136752136,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 12.435897435897434,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 14.273504273504273,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 11.897435897435898,
+    "tasks": 65
+   }
+  },
+  "default|17": {
+   "all": {
+    "mean": 10.196078431372548,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 10.683760683760683,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 14.188034188034187,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 10.06480698788391,
+    "tasks": 65
+   }
+  },
+  "reveal_all|3": {
+   "all": {
+    "mean": 65.07936507936508,
+    "tasks": 7
+   },
+   "original": {
+    "mean": 65.07936507936508,
+    "tasks": 7
+   },
+   "original_initial": {
+    "mean": 23.809523809523807,
+    "tasks": 7
+   }
+  },
+  "reveal_all|4": {
+   "all": {
+    "mean": 77.43589743589745,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 77.43589743589745,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 13.58974358974359,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 52.38095238095239,
+    "tasks": 7
+   }
+  },
+  "reveal_all|5": {
+   "all": {
+    "mean": 78.97435897435898,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 78.97435897435898,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 13.162393162393164,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 78.97435897435898,
+    "tasks": 65
+   }
+  },
+  "reveal_all|7": {
+   "all": {
+    "mean": 74.35897435897436,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 74.35897435897436,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 13.675213675213675,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 74.35897435897436,
+    "tasks": 65
+   }
+  },
+  "reveal_all|9": {
+   "all": {
+    "mean": 71.68091168091169,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 71.7948717948718,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 14.529914529914532,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 71.58974358974359,
+    "tasks": 65
+   }
+  },
+  "reveal_all|17": {
+   "all": {
+    "mean": 62.56410256410256,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 62.56410256410256,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 13.632478632478632,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 62.56410256410256,
+    "tasks": 65
+   }
+  },
+  "reveal_missing|3": {
+   "all": {
+    "mean": 74.60317460317461,
+    "tasks": 7
+   },
+   "original": {
+    "mean": 74.60317460317461,
+    "tasks": 7
+   },
+   "original_initial": {
+    "mean": 20.634920634920633,
+    "tasks": 7
+   }
+  },
+  "reveal_missing|4": {
+   "all": {
+    "mean": 91.28205128205128,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 91.28205128205128,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 13.376068376068377,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 71.42857142857143,
+    "tasks": 7
+   }
+  },
+  "reveal_missing|5": {
+   "all": {
+    "mean": 94.87179487179486,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 94.87179487179486,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 13.504273504273504,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 94.87179487179486,
+    "tasks": 65
+   }
+  },
+  "reveal_missing|7": {
+   "all": {
+    "mean": 94.87179487179486,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 94.87179487179486,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 13.119658119658121,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 94.87179487179486,
+    "tasks": 65
+   }
+  },
+  "reveal_missing|9": {
+   "all": {
+    "mean": 91.33903133903134,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 91.28205128205128,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 14.700854700854702,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 91.38461538461539,
+    "tasks": 65
+   }
+  },
+  "reveal_missing|17": {
+   "all": {
+    "mean": 94.87179487179486,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 94.87179487179486,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 12.478632478632479,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 94.87179487179486,
+    "tasks": 65
+   }
+  },
+  "tom|3": {
+   "all": {
+    "mean": 65.07936507936508,
+    "tasks": 7
+   },
+   "original": {
+    "mean": 65.07936507936508,
+    "tasks": 7
+   },
+   "original_initial": {
+    "mean": 30.158730158730158,
+    "tasks": 7
+   }
+  },
+  "tom|4": {
+   "all": {
+    "mean": 56.282051282051285,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 56.282051282051285,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 13.076923076923078,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 42.857142857142854,
+    "tasks": 7
+   }
+  },
+  "tom|5": {
+   "all": {
+    "mean": 47.794871794871796,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 48.205128205128204,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 13.034188034188036,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 46.15384615384615,
+    "tasks": 65
+   }
+  },
+  "tom|7": {
+   "all": {
+    "mean": 41.098901098901095,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 41.794871794871796,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 13.88888888888889,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 40.34188034188034,
+    "tasks": 65
+   }
+  },
+  "tom|9": {
+   "all": {
+    "mean": 32.87749287749288,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 33.547008547008545,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 13.58974358974359,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 32.39316239316239,
+    "tasks": 65
+   }
+  },
+  "tom|17": {
+   "all": {
+    "mean": 29.140271493212666,
+    "tasks": 65
+   },
+   "original": {
+    "mean": 29.48717948717949,
+    "tasks": 65
+   },
+   "original_initial": {
+    "mean": 13.076923076923078,
+    "tasks": 65
+   },
+   "added": {
+    "mean": 29.03353057199211,
+    "tasks": 65
+   }
+  }
+ }
+}

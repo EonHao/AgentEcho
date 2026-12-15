@@ -1,0 +1,21 @@
+# Paper: Section 4.6 and Appendix A.7, Table 7 (relay dose-response, 4-bit KV relay). Open models in process only.
+name: relay_dose_kv
+harness: orchestrator_worker
+tasks: all
+agents: native
+rounds: 1
+sessions: 3
+methods:
+- {name: kv_int4, e: 0}
+- {name: kv_int4, e: 1, variant: held}
+- {name: kv_int4, e: 1, variant: new}
+- {name: kv_int4, e: 1, variant: filler}
+- {name: kv_int4, e: 3, variant: held}
+- {name: kv_int4, e: 3, variant: new}
+- {name: kv_int4, e: 3, variant: filler}
+- {name: kv_int4, e: 7, variant: held}
+- {name: kv_int4, e: 7, variant: new}
+- {name: kv_int4, e: 7, variant: filler}
+- {name: kv_int4, e: 15, variant: held}
+- {name: kv_int4, e: 15, variant: new}
+- {name: kv_int4, e: 15, variant: filler}

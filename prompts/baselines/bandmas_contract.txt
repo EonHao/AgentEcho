@@ -1,0 +1,5 @@
+Write every message in exactly this format, using only the information you have received and the discussion:
+Claim: your main point, in at most 24 words
+Evidence: the facts it rests on, quoted from your information, in at most 50 words
+Uncertainty: what you are unsure about, in at most 20 words, or none
+Request: what you ask the others, in at most 16 words, or none

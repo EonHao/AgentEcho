@@ -1,0 +1,15 @@
+# GPT-6 Luna at its default reasoning effort (medium). The API rejects temperature and top_p while reasoning is on,
+# so no sampling parameters are sent. Any OpenAI-compatible endpoint serving the model works: set OPENAI_BASE_URL and
+# OPENAI_API_KEY (and GPT6_LUNA_MODEL if the endpoint names the model differently).
+name: gpt6_luna
+model: ${GPT6_LUNA_MODEL:-gpt-6-luna}
+base_url: ${OPENAI_BASE_URL:-https://api.openai.com/v1}
+api_key_env: OPENAI_API_KEY
+token_param: max_completion_tokens
+max_tokens: 32768
+sampling: {}
+stream: true
+api: responses      # streamed reasoning summaries keep long reasoning calls alive behind proxies
+timeout: 900
+concurrency: 64     # requests in flight per process
+retries: 12         # overload errors back off up to 60 s, about 8 min in all

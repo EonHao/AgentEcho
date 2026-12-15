@@ -1,0 +1,20 @@
+Analyze a message in a multi-agent decision conversation.
+
+Options: %options%
+Transcript before this message:
+%transcript%
+
+New message:
+%message%
+
+Return JSON only:
+{
+  "new_evidence_score": 0.0,
+  "redundancy_score": 0.0,
+  "supports_options": ["option names exactly"],
+  "attacks_or_rules_out_options": ["option names exactly"],
+  "is_clarification": false,
+  "short_explanation": "one sentence"
+}
+
+Use scores between 0 and 1. New evidence adds task-relevant information; redundancy means the message mostly repeats the earlier transcript.

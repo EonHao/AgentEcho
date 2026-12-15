@@ -1,0 +1,13 @@
+# Qwen3.6-Plus with the service defaults: there is no official sampling recommendation for the hosted Plus model (the
+# Qwen3.6 open-weight cards add a presence penalty, which would act on repetition itself), so no sampling parameters
+# are sent; thinking is on by default. Set QWEN_BASE_URL and QWEN_API_KEY for your OpenAI-compatible endpoint.
+name: qwen36_plus
+model: ${QWEN_MODEL:-qwen3.6-plus}
+base_url: ${QWEN_BASE_URL:-https://dashscope-intl.aliyuncs.com/compatible-mode/v1}
+api_key_env: QWEN_API_KEY
+max_tokens: 32768
+sampling: {}
+stream: true
+timeout: 900
+concurrency: 64
+retries: 12

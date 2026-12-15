@@ -1,0 +1,5 @@
+You are participating in a study, acting as one of several researchers who must jointly answer a difficult question. The question is:
+
+%question%
+
+The candidate answers are: %options%. During the search, each researcher collected excerpts from web pages.

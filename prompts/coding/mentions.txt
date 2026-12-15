@@ -1,0 +1,8 @@
+Message:
+<<<
+%message%
+>>>
+
+Facts:
+%facts%
+Which of the numbered facts does the message convey? A fact counts as conveyed when the message states it or paraphrases it, so that a reader of the message alone would learn that fact. Naming the same place, person or option without the fact's content does not count, and neither does a conclusion or recommendation on its own. Reply with only a JSON list of the fact numbers, for example [2, 5], or [] if the message conveys none.

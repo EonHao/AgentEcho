@@ -1,0 +1,10 @@
+# Paper: Appendix A.2, Table 4 (BC-HP). BC-HP is the hidden-profile version of BrowseComp-Plus (tasks/browsecomp.py),
+# run in the HiddenBench discussion harness: Default, the two prompting baselines that help most on HiddenBench
+# (Informing Asymmetry, theory of mind), Reveal-All, and the back-channel.
+name: bcp_main
+dataset: bcp
+tasks: hidden_profile   # this model's hidden-profile tasks (scripts/data/select_bcp.py)
+agents: native   # one evidence document per agent (three or four agents)
+rounds: 5
+sessions: 3
+methods: [default, informing_asymmetry, tom, reveal_all, reveal_missing]

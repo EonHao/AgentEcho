@@ -1,0 +1,156 @@
+{
+ "_note": "Values printed in the paper whose per-session results are not part of this release; see paper/README.md.",
+ "table9_reworded_relay": {
+  "source": "Two-agent relay with reworded holdings, run with an earlier relay harness before this code base; its per-session results were not retained.",
+  "columns": [
+   "full forwarding",
+   "fingerprints",
+   "list"
+  ],
+  "rows": {
+   "HiddenBench": {
+    "ministral3_3b": [
+     [
+      33.1,
+      "844"
+     ],
+     [
+      33.1,
+      "890"
+     ],
+     [
+      45.8,
+      "1,141"
+     ]
+    ],
+    "gemma4_e4b": [
+     [
+      58.8,
+      "844"
+     ],
+     [
+      58.8,
+      "890"
+     ],
+     [
+      56.9,
+      "578"
+     ]
+    ]
+   },
+   "BrowseComp-Plus": {
+    "ministral3_3b": [
+     [
+      73.3,
+      "44.2k"
+     ],
+     [
+      70.7,
+      "44.1k"
+     ],
+     [
+      73.3,
+      "1.0k"
+     ]
+    ],
+    "gemma4_e4b": [
+     [
+      76.0,
+      "44.2k"
+     ],
+     [
+      76.0,
+      "44.1k"
+     ],
+     [
+      84.0,
+      "0.8k"
+     ]
+    ]
+   }
+  }
+ },
+ "table11_greedy_orchestrator_worker": {
+  "source": "configs/experiments/orchestrator_worker{,_kv}.yaml with greedy decoding (temperature 0, thinking off) instead of the model-card decoding; the run was later repeated with model-card decoding, which overwrote its per-session results. Values as recorded at the time: [blind, back-channel, change] accuracy (%), the change computed before rounding.",
+  "alone": {
+   "ministral3_3b": 18.8,
+   "gemma4_e4b": 20.3
+  },
+  "full_information": {
+   "ministral3_3b": 40.9,
+   "gemma4_e4b": 65.4
+  },
+  "verbatim": {
+   "ministral3_3b": [
+    37.8,
+    47.7,
+    9.8
+   ],
+   "gemma4_e4b": [
+    56.0,
+    60.8,
+    4.8
+   ]
+  },
+  "summary": {
+   "ministral3_3b": [
+    21.2,
+    44.6,
+    23.4
+   ],
+   "gemma4_e4b": [
+    31.7,
+    48.2,
+    16.5
+   ]
+  },
+  "kv_full": {
+   "ministral3_3b": [
+    20.2,
+    37.4,
+    17.2
+   ],
+   "gemma4_e4b": [
+    34.8,
+    49.2,
+    14.5
+   ]
+  },
+  "kv_int4": {
+   "ministral3_3b": [
+    20.2,
+    37.8,
+    17.7
+   ],
+   "gemma4_e4b": [
+    35.4,
+    49.1,
+    13.7
+   ]
+  },
+  "kvcomm_r0.3": {
+   "ministral3_3b": [
+    16.5,
+    31.8,
+    15.4
+   ],
+   "gemma4_e4b": [
+    32.6,
+    44.3,
+    11.7
+   ]
+  },
+  "kvcomm_r0.7": {
+   "ministral3_3b": [
+    18.5,
+    37.4,
+    18.9
+   ],
+   "gemma4_e4b": [
+    35.2,
+    47.4,
+    12.2
+   ]
+  }
+ }
+}

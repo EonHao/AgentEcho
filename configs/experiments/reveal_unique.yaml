@@ -1,0 +1,11 @@
+# Paper: Section 4.5 and Appendix A.3, Table 5 (holdings or history): Reveal-All with global de-duplication, which
+# reads the transcript but not the recipients' holdings. Run with Gemma 4 E4B. Same tasks, agents, rounds and
+# sessions as Table 1 (main.yaml), and the seed depends only on (task, N, session), so every session is paired with
+# the Reveal-All and back-channel sessions of Table 1.
+name: reveal_unique
+tasks: all
+agents: native
+rounds: 5
+sessions: 5
+methods:
+  - reveal_unique

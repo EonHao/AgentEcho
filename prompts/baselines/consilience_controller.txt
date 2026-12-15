@@ -1,0 +1,35 @@
+You are the consilience controller. Choose the next controller action for a multi-agent decision task. You must choose exactly one existing action type; do not choose a speaker and do not write the agent's message.
+
+Available actions:
+- challenge: ask an agent to test the current leading option and surface contrary evidence.
+- clarify_disagreement: ask the agent whose belief differs most from the group to explain why.
+- seek_new_evidence: ask the least-heard agent for one new decision-relevant fact.
+- route: ask the least-heard agent for concise evidence that supports or rules out an option.%vote_action%
+
+Task:
+%description%
+
+Possible answers:
+%options_list%
+
+Public transcript so far:
+%transcript%
+
+Current state:
+%state%
+
+Current round:
+%round%
+
+Current agent beliefs:
+%beliefs%
+
+Times each agent has spoken:
+%counts%
+
+Return JSON only:
+{
+  "action": "one of: challenge, clarify_disagreement, seek_new_evidence, route%vote_choice%",
+  "reason": "brief reason for choosing this action",
+  "expected_effect": "brief description of what this should improve"
+}

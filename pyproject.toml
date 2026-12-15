@@ -1,0 +1,47 @@
+[project]
+name = "echo"
+version = "1.0.0"
+description = "Hidden-profile experiments for LLM multi-agent systems and the back-channel (More Agents, More Echo)"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Enhao Huang" }, { name = "Nanjun Zhou" }, { name = "Yiming Li" }, { name = "Mengze Hong" },
+    { name = "Benying Tan" }, { name = "Zhan Qin" }, { name = "Kui Ren" },
+]
+requires-python = ">=3.12"
+dependencies = ["openai>=1.60", "pyyaml>=6", "numpy>=2", "scipy>=1.13", "python-dotenv>=1"]
+
+[project.optional-dependencies]
+latent = ["torch>=2.4", "transformers==5.22.2"]  # KV protocols; the version used in the paper
+bcp = ["pyarrow>=15"]                            # building BC-HP
+paper = ["matplotlib>=3.9"]                      # figures
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/echo"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["latent: needs torch and transformers (the [latent] extra)"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = ["data", "results", "cache"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E401", "E501", "E702", "E731", "E741", "B023", "B905"]
+
+[tool.ruff.lint.per-file-ignores]
+"__init__.py" = ["F401"]
+"tests/*" = ["E402"]
+"scripts/coding/human_coding_xlsx.py" = ["E402"]
+"paper/*" = ["E402", "UP031"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["echo", "common", "style"]

@@ -1,0 +1,14 @@
+# Ministral 3 3B Instruct. Mistral recommends temperature 0.1-0.15 for the Instruct model, which has no thinking mode.
+# Text protocols call an OpenAI-compatible server (e.g. vLLM, scripts/serve_vllm.sh); MINISTRAL_BASE_URL may list several
+# replicas, comma-separated, and each agent's requests stay on one of them (llm/openai_compat.py). Latent protocols
+# load the weights in process from MINISTRAL_HF_PATH (a Hugging Face id or a local directory).
+name: ministral3_3b
+model: mistralai/Ministral-3-3B-Instruct-2512
+base_url: ${MINISTRAL_BASE_URL:-http://localhost:8001/v1}
+hf_path: ${MINISTRAL_HF_PATH:-mistralai/Ministral-3-3B-Instruct-2512-BF16}
+max_tokens: 2048
+sampling: {temperature: 0.1}
+seed: true
+stream: false
+timeout: 600
+concurrency: 32

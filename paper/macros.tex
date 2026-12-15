@@ -1,0 +1,13 @@
+% Macros used by the tables in paper/out/ (paper/make_tables.py). \input this file in the preamble.
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\definecolor{oursrow}{HTML}{EAF2FD}
+\definecolor{groupink}{HTML}{6B6A64}
+\newcommand{\grouprow}[2]{\multicolumn{#1}{@{}l}{\textcolor{groupink}{\textit{#2}}}\\}
+\newcommand{\running}{\textcolor{black!42}{\textit{running}}}
+\newcommand{\chg}[1]{\,{\scriptsize\textcolor{black!60}{(#1)}}}
+\newcommand{\ind}{\hspace{0.7em}}
+\newcolumntype{Y}{>{\raggedleft\arraybackslash}p{0.74cm}}  % one metric sub-column
+\newcommand{\spill}[1]{\makebox[0pt]{#1}}                     % a label that may run past its columns

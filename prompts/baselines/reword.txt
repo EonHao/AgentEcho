@@ -1,0 +1,3 @@
+Reword the following fact so that it keeps exactly the same meaning and every detail, but uses different words and sentence structure. Reply with the reworded fact only.%avoid%
+
+Fact: %fact%

@@ -1,0 +1,11 @@
+# Calibration of the methods that learn from tasks (runner/calibrate.py). `rounds` must equal T in the main
+# experiment, since the calibrated sessions must match the evaluated ones.
+rounds: 5
+agentprune:          # defaults of the authors' run_mmlu.py and run_gsm8k.py
+  iterations: 10
+  batch: 4
+  prune_every: 5
+  prune_rate: 0.25
+  lr: 0.1
+bandmas:
+  max_packets: 8     # packets replayed per profiling session

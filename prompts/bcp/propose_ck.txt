@@ -1,0 +1,6 @@
+Question:
+%question%
+
+Documents:
+%documents%
+Based only on these documents, what is the most likely answer to the question? Give a specific answer of the kind the question asks for, even if the documents do not settle it. Reply with only a JSON object: {"answer": "<short answer>", "documents": [<the numbers of the documents that support this answer>]}

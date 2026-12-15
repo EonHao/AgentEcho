@@ -1,0 +1,18 @@
+# Paper: Section 4.6 and Appendix A.6, Figure 4 (confederates): scripted agents repeating held facts, a hidden fact,
+# or another task's facts.
+name: confederates
+tasks: all
+agents: native
+rounds: 5
+sessions: 3
+methods:
+  - default
+  - {name: confederates, variant: held, count: 1}
+  - {name: confederates, variant: held, count: 3}
+  - {name: confederates, variant: held, count: 7}
+  - {name: confederates, variant: new, count: 1}
+  - {name: confederates, variant: new, count: 3}
+  - {name: confederates, variant: new, count: 7}
+  - {name: confederates, variant: filler, count: 1}
+  - {name: confederates, variant: filler, count: 3}
+  - {name: confederates, variant: filler, count: 7}

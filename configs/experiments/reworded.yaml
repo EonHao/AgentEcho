@@ -1,0 +1,9 @@
+# Paper: Section 4.5 and Appendix A.10, Table 9 (reworded holdings, HiddenBench rows): shared facts worded
+# differently for every agent (data/derived/rewordings.json), so fingerprints fail and the list form is needed.
+name: reworded
+tasks: all
+agents: native
+rounds: 5
+sessions: 3
+reworded: true
+methods: [default, reveal_missing, backchannel_list]

@@ -1,0 +1,1 @@
+Write one message to Person 1, who will make the final decision, in at most 45 words. Person 1 has their own information, which may overlap with yours; you do not know what it is. Output only the message.

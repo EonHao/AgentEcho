@@ -1,0 +1,10 @@
+Previous messages from other people:
+%group_discussion%
+
+You have received the following information, notice the order of these information are randomly shuffle, the order of facts does not indicate importance or relationship, please reason carefully:
+%information%
+Please decide and provide your rationale in the following JSON format:
+{
+    "vote": <A string, %possible_answers%>,
+    "rationale": <A string, representing your rationale>
+}

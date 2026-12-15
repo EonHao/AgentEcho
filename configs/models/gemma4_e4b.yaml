@@ -1,0 +1,14 @@
+# Gemma 4 E4B with the model card's sampling (temperature 1.0, top_p 0.95, top_k 64) and thinking off.
+# Text protocols call an OpenAI-compatible server (e.g. vLLM, scripts/serve_vllm.sh) at GEMMA_BASE_URL; latent protocols
+# load the weights in process from GEMMA_HF_PATH (a Hugging Face id or a local directory).
+name: gemma4_e4b
+model: google/gemma-4-E4B-it
+base_url: ${GEMMA_BASE_URL:-http://localhost:8002/v1}
+hf_path: ${GEMMA_HF_PATH:-google/gemma-4-E4B-it}
+max_tokens: 2048
+sampling: {temperature: 1.0, top_p: 0.95}
+extra_body: {top_k: 64, chat_template_kwargs: {enable_thinking: false}}
+seed: true
+stream: false
+timeout: 600
+concurrency: 32

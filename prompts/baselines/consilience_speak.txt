@@ -1,0 +1,5 @@
+
+Controller instruction:
+%instruction%
+
+Write your next message to the group. Share relevant evidence, clearly state if it rules out an option, communicate naturally, and do not refer to it as private information.

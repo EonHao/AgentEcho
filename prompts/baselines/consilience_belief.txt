@@ -1,0 +1,12 @@
+
+Give your current belief over the possible answers. Return JSON only:
+{
+  "belief": {"OPTION": 0.5},
+  "best_answer": "one option exactly as written",
+  "confidence": 0.0,
+  "one_sentence_evidence": "short evidence summary",
+  "needs_more_information": true
+}
+
+Include every possible answer exactly and make the probabilities sum to 1.
+Possible answers: %options%

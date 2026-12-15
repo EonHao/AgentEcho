@@ -1,0 +1,19 @@
+# Paper: Table 1 (main results): every baseline and both forms of the back-channel in the HiddenBench discussion
+# harness.
+name: main
+tasks: all
+agents: native   # one hidden fact per agent, as designed (58 tasks with 4 agents, 7 with 3)
+rounds: 5        # T, as in HiddenBench
+sessions: 5
+methods:
+  - default
+  - share_all
+  - informing_asymmetry
+  - tom
+  - reveal_all
+  - share_on_request
+  - secretary
+  - consilience    # Babu et al. (2026): controller-routed steps, N x rounds messages; own harness
+  - agentprune     # needs scripts/calibrate.py --method agentprune first
+  - bandmas        # needs scripts/calibrate.py --method bandmas first
+  - reveal_missing

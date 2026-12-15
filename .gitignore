@@ -1,0 +1,17 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.env
+
+# run outputs (results/<experiment>/<model>/, cache/<model>.sqlite)
+cache/
+results/
+paper/out/
+
+# BrowseComp-Plus is distributed encrypted; keep decrypted files and BC-HP out of the repository
+data/raw/browsecomp_plus/
+data/derived/bcp_*

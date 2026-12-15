@@ -1,0 +1,56 @@
+# Paper: Section 4.3 and Appendix A.1, Table 3 (orchestrator-worker, text protocols; any model). N - 1 workers each
+# send one message to a decider. N and k are method parameters (`agents` is not used by this harness); with one
+# worker k = 2 equals k = 1.
+name: orchestrator_worker
+harness: orchestrator_worker
+tasks: all
+agents: native
+rounds: 1
+sessions: 3
+methods:
+- {name: alone, n: 2, k: 1}  # the decider alone; its holdings do not depend on N or k
+- {name: verbatim, n: 2, k: 1}
+- {name: verbatim, n: 2, k: 1, backchannel: true}
+- {name: verbatim, n: 2, k: 1, random_keep: true}
+- {name: summary, n: 2, k: 1}
+- {name: summary, n: 2, k: 1, backchannel: true}
+- {name: verbatim, n: 3, k: 1}
+- {name: verbatim, n: 3, k: 1, backchannel: true}
+- {name: verbatim, n: 3, k: 1, random_keep: true}
+- {name: summary, n: 3, k: 1}
+- {name: summary, n: 3, k: 1, backchannel: true}
+- {name: verbatim, n: 3, k: 2}
+- {name: verbatim, n: 3, k: 2, backchannel: true}
+- {name: verbatim, n: 3, k: 2, random_keep: true}
+- {name: summary, n: 3, k: 2}
+- {name: summary, n: 3, k: 2, backchannel: true}
+- {name: verbatim, n: 5, k: 1}
+- {name: verbatim, n: 5, k: 1, backchannel: true}
+- {name: verbatim, n: 5, k: 1, random_keep: true}
+- {name: summary, n: 5, k: 1}
+- {name: summary, n: 5, k: 1, backchannel: true}
+- {name: verbatim, n: 5, k: 2}
+- {name: verbatim, n: 5, k: 2, backchannel: true}
+- {name: verbatim, n: 5, k: 2, random_keep: true}
+- {name: summary, n: 5, k: 2}
+- {name: summary, n: 5, k: 2, backchannel: true}
+- {name: verbatim, n: 9, k: 1}
+- {name: verbatim, n: 9, k: 1, backchannel: true}
+- {name: verbatim, n: 9, k: 1, random_keep: true}
+- {name: summary, n: 9, k: 1}
+- {name: summary, n: 9, k: 1, backchannel: true}
+- {name: verbatim, n: 9, k: 2}
+- {name: verbatim, n: 9, k: 2, backchannel: true}
+- {name: verbatim, n: 9, k: 2, random_keep: true}
+- {name: summary, n: 9, k: 2}
+- {name: summary, n: 9, k: 2, backchannel: true}
+- {name: verbatim, n: 17, k: 1}
+- {name: verbatim, n: 17, k: 1, backchannel: true}
+- {name: verbatim, n: 17, k: 1, random_keep: true}
+- {name: summary, n: 17, k: 1}
+- {name: summary, n: 17, k: 1, backchannel: true}
+- {name: verbatim, n: 17, k: 2}
+- {name: verbatim, n: 17, k: 2, backchannel: true}
+- {name: verbatim, n: 17, k: 2, random_keep: true}
+- {name: summary, n: 17, k: 2}
+- {name: summary, n: 17, k: 2, backchannel: true}

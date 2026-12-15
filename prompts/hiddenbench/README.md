@@ -1,0 +1,1 @@
+Verbatim copies of the prompts in the HiddenBench code release (anonymous.4open.science/r/HiddenBench_Anonymous_Repo, prompts/), used by src/echo/harness/discussion.py with the same placeholders (%description%, %information%, %extra%, %messages%, %group_discussion%, %possible_answers%).

@@ -1,0 +1,3 @@
+Reword the following excerpt from a web page so that it keeps exactly the same information and every detail (names, numbers, dates, places and titles stay unchanged), but uses different words and sentence structure. Reply with the reworded excerpt only.%avoid%
+
+Excerpt: %fact%

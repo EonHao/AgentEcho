@@ -1,0 +1,7 @@
+# Smoke test against a live endpoint: one task, two rounds, one session.
+name: smoke
+tasks: [hb001]
+agents: native
+rounds: 2
+sessions: 1
+methods: [default, reveal_missing]

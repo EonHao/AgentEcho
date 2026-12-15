@@ -1,0 +1,7 @@
+Question:
+%question%
+
+The correct answer is: %answer%
+Another candidate is: %other%
+
+Give one more candidate answer of the same kind (for example another person, place, year or title) that is plausible for the question but wrong, and different from both. Reply with only a JSON object: {"answer": "<short answer>"}

@@ -1,0 +1,9 @@
+# Paper: Section 4.4, Figure 3 and Appendix A.4, Table 6 (scaling): adding agents that hold the shared facts only (the hidden facts stay fixed;
+# Proposition 1, second part).
+name: scaling
+tasks: all
+agents: [3, 4, 5, 7, 9, 17]  # N below the native size is skipped per task
+rounds: 5
+sessions: 3
+methods: [default, reveal_all, bandmas, tom, reveal_missing]  # + the strongest baseline per category;
+# Consilience, whose cost grows with N^3, runs up to N = 9 on 20 tasks (scaling_consilience.yaml)

@@ -1,0 +1,9 @@
+# Paper: Figure 3 (scaling), Consilience. Its per-step belief elicitation makes a session cost grow with N^3, so it
+# runs up to N = 9 on 20 tasks, 4 per fold drawn with random.Random("scaling_consilience") (folds are stratified by the
+# number of hidden facts). Seeds depend on (task, N, session) only, so these sessions pair with those of scaling.yaml.
+name: scaling_consilience
+tasks: [hb019, hb036, hb039, hb052, hb010, hb012, hb023, hb042, hb029, hb055, hb058, hb063, hb021, hb035, hb045, hb059, hb015, hb020, hb037, hb053]
+agents: [3, 4, 5, 7, 9]
+rounds: 5
+sessions: 3
+methods: [consilience]

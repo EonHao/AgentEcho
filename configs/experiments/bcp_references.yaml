@@ -1,0 +1,11 @@
+# Paper: Appendix A.2 (BC-HP references): one agent with every excerpt, one with the shared excerpts only, and every
+# agent deciding alone from its own excerpts. They also select the tasks that are hidden profiles for the model
+# (scripts/data/select_bcp.py).
+name: bcp_references
+dataset: bcp
+harness: single
+tasks: all
+agents: native
+rounds: 0
+sessions: 3
+methods: [full_information, shared_only, alone]
