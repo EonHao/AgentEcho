@@ -189,8 +189,10 @@ python paper/snapshot_coding.py
 
 - **HiddenBench** (Li, Naito and Shirado, 2026; MIT) is included unchanged in `data/raw/hiddenbench/`. `data/derived/`
   holds the common-knowledge options and rewordings built by `scripts/data/`.
-- **BC-HP** is built from BrowseComp-Plus (Chen et al., 2026), which is distributed encrypted, so we ship the builder
-  rather than the data. Decrypt BrowseComp-Plus as its authors describe, set `BCP_PARQUET_DIR`, and run
+- **BC-HP** is built from BrowseComp-Plus (Chen et al., 2026) and released on the Hugging Face Hub as
+  [`yuzhe/bc-hp`](https://huggingface.co/datasets/yuzhe/bc-hp): all 442 tasks, plus the 65 hidden-profile tasks used for
+  Gemma 4 E4B and Ministral 3 3B. Text fields are encrypted as in BrowseComp-Plus; the dataset card shows how to decrypt
+  them. To rebuild it, decrypt BrowseComp-Plus as its authors describe, set `BCP_PARQUET_DIR`, and run
   `scripts/data/build_bcp.py`, then `bcp_references` and `scripts/data/select_bcp.py`.
 
 ## Code layout
