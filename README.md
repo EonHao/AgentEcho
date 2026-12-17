@@ -23,7 +23,8 @@ Kui Ren<sup>1</sup>
 </p>
 
 <p>
-<img src="https://img.shields.io/badge/Paper-arXiv%20(coming%20soon)-b31b1b?style=flat-square" alt="Paper">
+<a href="https://arxiv.org/abs/2612.24280"><img src="https://img.shields.io/badge/arXiv-2612.24280-b31b1b?style=flat-square" alt="arXiv:2612.24280"></a>
+<a href="https://huggingface.co/papers/2612.24280"><img src="https://img.shields.io/badge/HF%20Papers-2612.24280-ffd21e?style=flat-square" alt="Hugging Face Paper"></a>
 <img src="https://img.shields.io/badge/Python-3.12-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python 3.12">
 <img src="https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square" alt="MIT License">
 </p>
@@ -226,8 +227,11 @@ hooks (`src/echo/methods/base.py`). The back-channel is
   title   = {More Agents, More Echo: Why {LLM} Multi-Agent Systems Overlook What Only One Agent Knows},
   author  = {Huang, Enhao and Zhou, Nanjun and Li, Yiming and Hong, Mengze and
              Tan, Benying and Qin, Zhan and Ren, Kui},
-  journal = {arXiv preprint},
-  year    = {2026}
+  journal       = {arXiv preprint arXiv:2612.24280},
+  year          = {2026},
+  eprint        = {2612.24280},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2612.24280}
 }
 ```
 
